@@ -16,7 +16,9 @@
 //      yogurt is the twist that makes it taste like far more effort than
 //      it is. The spinach cooks from frozen, so there is nothing to chop
 //      and nothing to wash except the pan.
-// Running the program prints the recipe, and nothing else.
+// Running the program prints the recipe, and nothing else. (Revised twice:
+// first grouped into a sections object, then returned to this direct
+// form — the printed recipe never changed.)
 
 const title = "DORM POWER SCRAMBLE — 10 minutes, ~32g protein, about $1.20 a plate";
 const ingredients = [
